@@ -36,6 +36,10 @@ git clone https://github.com/devuops12/ChordCraft.git
 cd ChordCraft
 npx serve .
 
+## AI usage
+
+  ai was used as a debugging assistant and to double check music theory logic (such as scale intervals and chord construction during devolopment )
+
 ## Roadmap
 
 - **v1.0:** Core music theory engine, Roman numeral progression builder, presets, and `localStorage` persistence.
